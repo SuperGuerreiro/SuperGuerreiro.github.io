@@ -48,8 +48,8 @@
     "title": "Nothingness Lies Ahead [EP]",
     "year": "2025",
     "cover": "assets/img/albumCovers/nothingness_cover.jpg",
-    "description": "",
-    "extraDescription": "",
+    "description": "Our 27-minute EP 'NOTHINGNESS LIES AHEAD', featuring the singles 'DOWN INTO THE ABYSS', 'BOUND BY ETERNITY TO DEATH' and 'IN THE RUINS OF A DREAM'",
+    "extraDescription": "With this EP, we aimed to expand and further evolve the heavier and more progressive parts of our sound, while diving into the themes of existential struggle, the relentless passage of time and the absurdity of persisting in the absence of progress, yet still having the will to endure, even when everything feels bleak and meaningless. NOTHINGNESS LIES AHEAD was shaped by our personal experiences and symbolizes a metaphorical permanence in purgatory, channeling themes of isolation and emotional instability originating from uncertainty. As always, we poured our hearts and souls into this EP and while it has been a long road, we're proud to finally have it out! Give it a listen and enjoy, thank you all for the continuous support! <3",
     "bandCredits": [
       "Renato Guerreiro | Main vocals & Guitars",
       "Henrique Simas | Guitars",
@@ -65,76 +65,6 @@
     ],
     "releaseDate": "Released August 8th, 2025",
     "spotify": "https://open.spotify.com/embed/album/76jtGlp54ABcr4TTQjSHYZ"
-  },
-  {
-    "id": "album5",
-    "title": "In The Ruins Of A Dream [Single]",
-    "year": "2025",
-    "cover": "assets/img/albumCovers/ruins.jpg",
-    "description": "",
-    "extraDescription": "",
-    "bandCredits": [
-      "Renato Guerreiro | Main vocals & Guitars",
-      "Henrique Simas | Guitars",
-      "Nuno Cruz | Bass",
-      "Bernardo Rebelo | Drums & Backing Vocals"
-    ],
-    "extraCredits": [
-    ],
-    "productionCredits": [
-      "Produced by Crimson Bridge",
-      "Mixed & Mastered by Bernardo Rebelo",
-      "Layout & Design by Bernardo Rebelo & Renato Guerreiro"
-    ],
-    "releaseDate": "Released June 20th, 2025",
-    "spotify": "https://open.spotify.com/embed/track/2sw7v4n0JXuLp3N3Vg41u8?si=9c042c6e21e740e1"
-  },
-  {
-    "id": "album4",
-    "title": "Bound By Eternity To Death [Single]",
-    "year": "2025",
-    "cover": "assets/img/albumCovers/boundcapa.jpg",
-    "description": "",
-    "extraDescription": "",
-    "bandCredits": [
-      "Renato Guerreiro | Main vocals & Guitars",
-      "Henrique Simas | Guitars",
-      "Nuno Cruz | Bass",
-      "Bernardo Rebelo | Drums & Backing Vocals"
-    ],
-    "extraCredits": [
-      "André Nogueira, Daniel Almeida, Filipe Alaiz, Pedro Pinheiro | Crowd Vocals"
-    ],
-    "productionCredits": [
-      "Produced by Crimson Bridge",
-      "Mixed & Mastered by Bernardo Rebelo",
-      "Layout & Design by Bernardo Rebelo & Renato Guerreiro"
-    ],
-    "releaseDate": "Released May 23rd, 2025",
-    "spotify": "https://open.spotify.com/embed/track/52ViWXVW2iGt8TO9D3V8ZI"
-  },
-  {
-    "id": "album3",
-    "title": "Down Into The Abyss [Single]",
-    "year": "2025",
-    "cover": "assets/img/albumCovers/down.jpg",
-    "description": "",
-    "extraDescription": "",
-    "bandCredits": [
-      "Renato Guerreiro | Main vocals & Guitars",
-      "Henrique Simas | Guitars",
-      "Nuno Cruz | Bass",
-      "Bernardo Rebelo | Drums & Backing Vocals"
-    ],
-    "extraCredits": [
-    ],
-    "productionCredits": [
-      "Produced by Crimson Bridge",
-      "Mixed & Mastered by Bernardo Rebelo",
-      "Layout & Design by Bernardo Rebelo & Renato Guerreiro"
-    ],
-    "releaseDate": "Released April 25th, 2025",
-    "spotify": "https://open.spotify.com/embed/track/5JWlZFTz5QKeI9PFvpJkNz"
   },
   {
     "id": "album2",

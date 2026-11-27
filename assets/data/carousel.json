@@ -1,14 +1,21 @@
-[
+[  
+  {
+    "backgroundImage": "assets/img/carousel/violence-thumbnail.jpg",
+    "subheading": "New Single Out Now!",
+    "heading": "THE VIOLENCE OF BEING",
+    "buttonText": "WATCH NOW",
+    "buttonLink": "https://www.youtube.com/watch?v=7pPXSnUzG6Y"
+  },
   {
     "backgroundImage": "assets/img/carousel/unfading-thumbnail.jpg",
-    "subheading": "New Single Out Now!",
+    "subheading": "Check Out The Music Video For",
     "heading": "UNFADING SILHOUETTES",
     "buttonText": "WATCH NOW",
     "buttonLink": "https://www.youtube.com/watch?v=xHFub8pgtTM"
   },
   {
     "backgroundImage": "assets/img/carousel/ruins-thumbnail.jpg",
-    "subheading": "New EP Out Now!",
+    "subheading": "Check out our EP!",
     "heading": "NOTHINGNESS LIES AHEAD",
     "buttonText": "LISTEN NOW",
     "buttonLink": "https://crimsonbridge.bandcamp.com/album/nothingness-lies-ahead"
